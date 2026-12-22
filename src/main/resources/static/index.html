@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5fbfb">
+  <meta name="description" content="Care360 AI helps you find a doctor, book an appointment, and track your live hospital queue. Less Waiting, Better Healthcare.">
+  <title>Care360 AI | Less Waiting, Better Healthcare</title>
+  <link rel="icon" type="image/svg+xml" href="images/care360-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Care360 AI home">
+        <img src="images/care360-mark.svg" width="42" height="42" alt="">
+        <span class="brand-copy"><strong>Care360 <span>AI</span></strong><small>SMARTER CARE, SIMPLER DAYS</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#find-doctor">Find a doctor</a>
+        <a href="#departments">Departments</a>
+        <a href="#queue">Live queue</a>
+        <a href="#how-it-works">How it works</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path></svg>
+        </button>
+        <a class="nav-login" href="login.html">Log in</a>
+        <a class="nav-login admin-login-link" href="/admin/">Admin login</a>
+        <a class="button button-small button-primary" href="register.html">Create account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> A calmer way to visit the hospital</div>
+          <h1>Good care,<br>without the <span class="text-gradient">long wait.</span></h1>
+          <p class="hero-description">Find the right doctor, plan your visit, and know what to expect before you arrive. Your time matters as much as your health.</p>
+          <div class="hero-actions">
+            <a class="button button-primary button-large" href="login.html?next=appointment">
+              Book an appointment
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"></path></svg>
+            </a>
+            <a class="button button-outline button-large" href="#queue">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="M10 6v4l3 2"></path></svg>
+              Track your token
+            </a>
+          </div>
+          <div class="hero-assurance">
+            <div class="avatar-stack" aria-hidden="true"><span>AM</span><span>JR</span><span>SK</span><b>+</b></div>
+            <p><strong>Care that keeps you in the loop.</strong><br><span>Clear updates, from booking to check-in.</span></p>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustration of a patient checking a hospital queue">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="visual-cross">+</div>
+          <div class="visual-card doctor-card">
+            <div class="doctor-portrait"><span>DR</span><i></i></div>
+            <div class="doctor-card-copy"><strong>Care, on your time</strong><span>Plan your visit with confidence</span></div>
+            <div class="verified-badge" aria-label="Verified"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10 3 3 7-7"></path></svg></div>
+          </div>
+          <div class="visual-card queue-float">
+            <div class="queue-float-top"><span class="live-pulse"></span><span>LIVE QUEUE TRACKING</span></div>
+            <div class="queue-number-row"><span>Appointment updates</span><strong>10-sec refresh</strong></div>
+            <div class="queue-progress"><span></span></div>
+            <div class="queue-float-bottom"><span>Sign in to track your token</span></div>
+          </div>
+          <div class="visual-note"><span class="note-icon">✳</span><span>Less waiting.<br><strong>More peace of mind.</strong></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Care360 benefits">
+      <div class="container trust-inner">
+        <div><span class="trust-icon">◷</span><span><strong>Plan ahead</strong><small>Know what to expect</small></span></div>
+        <div><span class="trust-icon">⌖</span><span><strong>Find your specialist</strong><small>Care that fits your needs</small></span></div>
+        <div><span class="trust-icon">♧</span><span><strong>Stay informed</strong><small>Updates along the way</small></span></div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="find-doctor">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div><span class="section-kicker">CARE, CLOSER</span><h2>Find the right doctor</h2><p>Explore active doctors and their current appointment availability.</p></div>
+          <a class="text-link" href="login.html?next=appointment">See appointment options <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="doctor-search" role="search">
+          <label class="search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <span class="visually-hidden">Search doctors by name</span>
+            <input id="doctor-search-input" type="search" placeholder="Doctor name or specialty" autocomplete="off">
+          </label>
+          <label class="select-field">
+            <span class="visually-hidden">Filter by department</span>
+            <select id="doctor-department-filter">
+              <option value="">All departments</option>
+            </select>
+          </label>
+          <a class="button button-primary search-button" id="doctor-search-button" href="#doctor-results">Search doctors</a>
+        </div>
+        <div class="doctor-grid" id="doctor-results" aria-live="polite" aria-busy="true"></div>
+        <p class="empty-state" id="doctor-empty-state" role="status">Loading doctors…</p>
+      </div>
+    </section>
+
+    <section class="section" id="departments">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div><span class="section-kicker">ONE PLACE, MANY SPECIALTIES</span><h2>Care for every chapter</h2><p>Explore departments and find a good place to start.</p></div>
+          <a class="text-link" href="#find-doctor">Find a doctor <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="department-grid" data-department-results aria-live="polite"></div>
+        <p class="empty-state" data-department-empty role="status">Loading departments…</p>
+      </div>
+    </section>
+
+    <section class="section queue-section" id="queue">
+      <div class="container queue-layout">
+        <div class="queue-copy">
+          <span class="section-kicker">A LITTLE MORE CERTAINTY</span>
+          <h2>Your visit, at a glance.</h2>
+          <p>Track an appointment booked to your account. Queue position updates automatically as your doctor or care team updates the queue.</p>
+          <form class="token-form" id="token-form">
+            <label for="token-input">Enter your appointment token</label>
+            <div class="token-input-row"><input id="token-input" type="text" placeholder="Token from your booking" autocomplete="off" required maxlength="32"><button type="submit" class="button button-primary">Track token</button></div>
+            <p class="token-feedback" id="token-feedback" aria-live="polite">Sign in with the patient account that booked the appointment. Updates refresh every 10 seconds.</p>
+          </form>
+          <div class="queue-disclaimer"><span aria-hidden="true">ⓘ</span> Wait times are estimates based on recent consultation durations, not guarantees.</div>
+        </div>
+        <div class="queue-panel" aria-label="Appointment queue status" aria-live="polite">
+          <div class="queue-panel-header"><div><span class="section-kicker">LIVE APPOINTMENT TRACKER</span><h3>Your appointment</h3><p data-queue-doctor>Queue information appears here after you track your token.</p></div><span class="queue-status"><i></i><span data-queue-status>Not tracking</span></span></div>
+          <div class="queue-empty-state" data-queue-empty>Enter the token from your booking to view your appointment status and queue position.</div>
+          <div data-queue-details hidden>
+            <div class="queue-token-card"><div><span class="token-label">APPOINTMENT TOKEN</span><strong data-queue-token></strong></div><span class="token-icon" aria-hidden="true">⌁</span></div>
+            <p class="queue-appointment-time" data-queue-time></p>
+            <div class="queue-stats"><div><span>Queue position</span><strong data-queue-position></strong></div><div><span>Patients ahead</span><strong data-queue-ahead></strong></div><div class="queue-wait-stat"><span>Estimated wait</span><strong data-queue-wait></strong></div></div>
+            <p class="queue-estimate-note" data-queue-estimate>Wait time is an estimate based on this doctor's recent completed consultations.</p>
+          </div>
+          <div class="queue-panel-foot"><span>Live appointment status · refreshes every 10 seconds</span><span class="queue-foot-icon" aria-hidden="true">↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="arrival-section">
+      <div class="container arrival-card">
+        <div class="arrival-art" aria-hidden="true"><div class="arrival-sun"></div><div class="arrival-road"></div><div class="arrival-pin">⌖</div><div class="arrival-card-mini"><span class="mini-dot"></span><span>Suggested arrival</span><strong>10:10 AM</strong></div></div>
+        <div class="arrival-copy"><span class="section-kicker">SMART ARRIVAL ASSISTANT</span><h2>Arrive closer to your turn.</h2><p>In a connected hospital, arrival suggestions can help balance time at home with time in the waiting room. This sample preview is illustrative only.</p><div class="arrival-tip"><span>✦</span><span><strong>Sample suggestion</strong><br>Consider arriving about 15 minutes before your estimated turn.</span></div></div>
+        <span class="sample-stamp">DEMO</span>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-heading centered-heading"><span class="section-kicker">SIMPLE FROM THE START</span><h2>A smoother visit in 3 steps</h2><p>Less uncertainty before you arrive. More time for what matters.</p></div>
+        <div class="steps-grid">
+          <article class="step-card"><div class="step-number">01</div><div class="step-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="14" r="9"></circle><path d="m21 21 7 7M14 10v8m-4-4h8"></path></svg></div><h3>Choose your care</h3><p>Explore specialties and find a doctor who fits your needs.</p></article>
+          <article class="step-card"><div class="step-number">02</div><div class="step-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="7" width="22" height="21" rx="3"></rect><path d="M10 4v6m12-6v6M5 13h22m-15 6h8"></path></svg></div><h3>Plan your visit</h3><p>Book a time and get a digital token for your appointment.</p></article>
+          <article class="step-card"><div class="step-number">03</div><div class="step-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 24V8m0 16h23M9 20l6-6 5 3 7-9"></path><circle cx="27" cy="8" r="2"></circle></svg></div><h3>Follow your queue</h3><p>Check progress and use arrival guidance to plan ahead.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint features-section" id="features">
+      <div class="container">
+        <div class="section-heading centered-heading"><span class="section-kicker">THOUGHTFUL BY DESIGN</span><h2>More clarity at every step</h2><p>Tools that help make a hospital visit feel more manageable.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="feature-icon feature-teal">⌁</span><h3>Digital queue tokens</h3><p>Keep your place in the queue easy to find.</p></article>
+          <article class="feature-card"><span class="feature-icon feature-blue">◷</span><h3>Wait-time estimates</h3><p>Get a helpful estimate, never a promise.</p></article>
+          <article class="feature-card"><span class="feature-icon feature-purple">▦</span><h3>QR-ready check-in</h3><p>Make arrival simpler with a scannable appointment pass.</p></article>
+          <article class="feature-card"><span class="feature-icon feature-orange">♧</span><h3>Timely updates</h3><p>Stay informed as your visit moves along.</p></article>
+        </div>
+        <p class="demo-caption">Queue tracking uses your appointment records. Wait times are estimates, not guarantees.</p>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-inner"><div><span class="section-kicker">YOUR TIME IS PART OF YOUR CARE</span><h2>Ready for a calmer visit?</h2><p>Create an account to explore the Care360 AI experience.</p></div><div class="cta-actions"><a class="button button-white button-large" href="register.html">Create your account <span aria-hidden="true">→</span></a><a class="cta-login" href="login.html">Already have an account? Log in</a></div><div class="cta-decoration cta-circle-one"></div><div class="cta-decoration cta-circle-two"></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand" href="index.html"><img src="images/care360-mark.svg" width="40" height="40" alt=""><span class="brand-copy"><strong>Care360 <span>AI</span></strong><small>SMARTER CARE, SIMPLER DAYS</small></span></a><p>Less Waiting, Better Healthcare.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="#find-doctor">Find a doctor</a><a href="#departments">Departments</a><a href="#queue">Queue preview</a></div><div><strong>Your account</strong><a href="login.html">Log in</a><a href="register.html">Create account</a><a href="#how-it-works">How it works</a></div><div><strong>Care360 AI</strong><a href="#features">Our features</a><a href="#main-content">Back to top ↑</a><span class="footer-demo">Fictional demo experience</span></div></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span data-current-year>2026</span> Care360 AI.</span><span>Some homepage profiles are illustrative · Wait estimates are not guarantees or medical advice.</span></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5fbfb">
+  <title>Patient dashboard | Care360 AI</title>
+  <link rel="icon" type="image/svg+xml" href="images/care360-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body class="dashboard-page" data-dashboard="patient">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Care360 AI home"><img src="images/care360-mark.svg" width="42" height="42" alt=""><span class="brand-copy"><strong>Care360 <span>AI</span></strong><small>SMARTER CARE, SIMPLER DAYS</small></span></a>
+      <div class="dashboard-nav"><span class="role-badge">PATIENT</span><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Toggle color theme"><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path></svg></button><button class="button button-outline button-small" type="button" data-logout>Log out</button></div>
+    </div>
+  </header>
+  <main class="dashboard-layout" id="main-content">
+    <aside class="dashboard-sidebar" aria-label="Patient navigation">
+      <div class="sidebar-profile"><span class="sidebar-avatar" data-avatar-initials>--</span><span><strong data-sidebar-name>Loading profile</strong><small>Patient account</small></span></div>
+      <nav class="sidebar-links">
+        <a href="#overview" class="is-active">Overview</a><a href="#book-appointment">Find a doctor</a><a href="#appointments">Appointments</a><a href="#history">Visit history</a><a href="#profile">Profile</a>
+      </nav>
+      <div class="sidebar-note"><strong>Care, in one place</strong><span>Your appointment information is private to your account.</span></div>
+    </aside>
+    <div class="dashboard-content">
+      <section id="overview" class="dashboard-welcome">
+        <div><span class="section-kicker">YOUR CARE360 SPACE</span><h1>Welcome, <span data-user-name>there</span></h1><p class="dashboard-intro">Your care journey, appointments, and visit details at a glance.</p></div>
+        <a class="button button-primary" href="#book-appointment">Book an appointment <span aria-hidden="true">→</span></a>
+      </section>
+      <p class="dashboard-feedback" data-dashboard-feedback role="status" aria-live="polite"></p>
+      <section class="dashboard-metrics" aria-label="Patient overview">
+        <article class="metric-card"><span>Upcoming appointments</span><strong data-upcoming-count>—</strong><small>From your appointment records</small></article>
+        <article class="metric-card"><span>Next appointment</span><strong class="metric-value" data-next-appointment>None scheduled</strong><small data-next-doctor>Choose a doctor to get started</small></article>
+        <article class="metric-card"><span>Notifications</span><strong class="metric-value" data-notification-state>Pending</strong><small>Delivery is not enabled yet</small></article>
+      </section>
+      <section id="book-appointment" class="dashboard-panel">
+        <div class="panel-heading"><div><span class="section-kicker">CARE TEAM</span><h2>Find and book a doctor</h2><p>Search by doctor name or department, then choose a visit time.</p></div></div>
+        <div class="dashboard-search">
+          <label class="search-field"><span class="visually-hidden">Search doctors</span><input type="search" data-doctor-search placeholder="Doctor name or department"></label>
+          <label class="select-field"><span class="visually-hidden">Filter by department</span><select data-department-filter><option value="">All departments</option></select></label>
+        </div>
+        <div class="doctor-results" data-doctor-results><p class="empty-state">Loading available doctors…</p></div>
+        <form class="appointment-form" data-booking-form>
+          <h3>Appointment details</h3>
+          <label>Selected doctor<select name="doctorId" required data-selected-doctor><option value="">Choose a doctor above</option></select></label>
+          <label>Date and time<input name="scheduledAt" type="datetime-local" required data-appointment-time></label>
+          <label>Reason for visit<input name="reason" maxlength="500" required placeholder="Briefly describe what you need help with"></label>
+          <button class="button button-primary" type="submit">Confirm appointment</button>
+          <p class="form-feedback" data-booking-feedback aria-live="polite"></p>
+        </form>
+      </section>
+      <section id="appointments" class="dashboard-panel">
+        <div class="panel-heading"><div><span class="section-kicker">YOUR SCHEDULE</span><h2>Upcoming appointments</h2><p>Your appointment token and queue information appear here when available.</p></div></div>
+        <div class="appointment-list" data-upcoming-list><p class="empty-state">Loading your appointments…</p></div>
+        <p class="data-disclaimer">Queue position uses recorded appointments for that doctor and date. Wait estimates are shown only when completed consultation data is available.</p>
+      </section>
+      <section id="history" class="dashboard-panel">
+        <div class="panel-heading"><div><span class="section-kicker">PAST VISITS</span><h2>Appointment history</h2></div></div>
+        <div class="appointment-list" data-history-list><p class="empty-state">Loading your visit history…</p></div>
+      </section>
+      <section id="profile" class="dashboard-panel">
+        <div class="panel-heading"><div><span class="section-kicker">ACCOUNT</span><h2>Profile management</h2><p>Update your contact details. Email changes are not currently supported.</p></div></div>
+        <form class="profile-form" data-profile-form>
+          <label>Full name<input name="fullName" required maxlength="120"></label>
+          <label>Email address<input name="email" type="email" disabled></label>
+          <label>Mobile number<input name="mobileNumber" type="tel" required></label>
+          <button class="button button-outline" type="submit">Save profile</button>
+          <p class="form-feedback" data-profile-feedback aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+  <dialog class="dashboard-dialog" data-reschedule-dialog>
+    <form data-reschedule-form>
+      <h2>Reschedule appointment</h2>
+      <label>New date and time<input name="scheduledAt" type="datetime-local" required data-reschedule-time></label>
+      <input type="hidden" name="appointmentId">
+      <div class="dialog-actions"><button class="button button-outline" type="button" data-dialog-close>Keep current time</button><button class="button button-primary" type="submit">Save new time</button></div>
+      <p class="form-feedback" data-reschedule-feedback aria-live="polite"></p>
+    </form>
+  </dialog>
+  <footer class="auth-footer"><span>© <span data-current-year>2026</span> Care360 AI</span><span>Less Waiting, Better Healthcare.</span></footer>
+</body>
+</html>

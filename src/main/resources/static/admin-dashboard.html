@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5fbfb">
+  <title>Admin dashboard | Care360 AI</title>
+  <link rel="icon" type="image/svg+xml" href="images/care360-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body class="dashboard-page" data-dashboard="admin">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Care360 AI home"><img src="images/care360-mark.svg" width="42" height="42" alt=""><span class="brand-copy"><strong>Care360 <span>AI</span></strong><small>SMARTER CARE, SIMPLER DAYS</small></span></a>
+      <div class="dashboard-nav"><span class="role-badge">ADMIN</span><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Toggle color theme"><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l-1.42-1.42m11.3-11.3 1.42-1.42"></path></svg><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path></svg></button><button class="button button-outline button-small" type="button" data-logout>Log out</button></div>
+    </div>
+  </header>
+  <main class="dashboard-layout" id="main-content">
+    <aside class="dashboard-sidebar" aria-label="Admin navigation">
+      <div class="sidebar-profile"><span class="sidebar-avatar" data-avatar-initials>--</span><span><strong data-sidebar-name>Loading profile</strong><small>Administrator</small></span></div>
+      <nav class="sidebar-links"><a href="#overview" class="is-active">Overview</a><a href="#queues">Hospital queue</a><a href="#appointments">Appointments</a><a href="#departments">Departments</a><a href="#accounts">Accounts</a></nav>
+      <div class="sidebar-note"><strong>Operations overview</strong><span>Counts and queue data are read from Care360 records.</span></div>
+    </aside>
+    <div class="dashboard-content">
+      <section id="overview" class="dashboard-welcome">
+        <div><span class="section-kicker">HOSPITAL OPERATIONS</span><h1>Welcome, <span data-user-name>there</span></h1><p class="dashboard-intro">A live view of registered accounts, appointments, and today's queue.</p></div>
+        <span class="live-label"><i></i> Data from hospital records</span>
+      </section>
+      <p class="dashboard-feedback" data-dashboard-feedback role="status" aria-live="polite"></p>
+      <section class="dashboard-metrics" aria-label="Hospital statistics">
+        <article class="metric-card"><span>Total patients</span><strong data-total-patients>—</strong><small>Registered patient accounts</small></article>
+        <article class="metric-card"><span>Total doctors</span><strong data-total-doctors>—</strong><small>Registered doctor accounts</small></article>
+        <article class="metric-card"><span>Total appointments</span><strong data-total-appointments>—</strong><small>All recorded appointments</small></article>
+        <article class="metric-card"><span>Today's queue</span><strong data-hospital-queue-count>—</strong><small>Booked and in progress</small></article>
+      </section>
+      <section id="queues" class="dashboard-panel">
+        <div class="panel-heading"><div><span class="section-kicker">TODAY</span><h2>Monitor hospital queues</h2><p>Patient and appointment data are visible to administrators only.</p></div></div>
+        <div class="table-wrap"><table class="data-table"><thead><tr><th>Token</th><th>Patient</th><th>Doctor</th><th>Appointment</th><th>Status</th></tr></thead><tbody data-admin-queue><tr><td colspan="5">Loading today's queue…</td></tr></tbody></table></div>
+        <div class="analytics-note"><strong>Waiting-time analytics</strong><span data-admin-wait-analytics>Waiting-time estimate is pending consultation history.</span></div>
+      </section>
+      <section id="appointments" class="dashboard-panel">
+        <div class="panel-heading"><div><span class="section-kicker">SCHEDULING</span><h2>Manage appointments</h2><p>Review recorded visits and cancel appointments that are still booked.</p></div></div>
+        <div class="table-wrap"><table class="data-table"><thead><tr><th>Token</th><th>Patient</th><th>Doctor</th><th>Appointment</th><th>Reason</th><th>Status</th><th>Action</th></tr></thead><tbody data-admin-appointments><tr><td colspan="7">Loading appointments…</td></tr></tbody></table></div>
+      </section>
+      <section id="departments" class="dashboard-panel">
+        <div class="panel-heading"><div><span class="section-kicker">CARE TEAMS</span><h2>Manage departments</h2></div></div>
+        <div class="department-admin-list" data-admin-departments><p class="empty-state">No departments yet. Add one to organize doctors.</p></div>
+        <form class="inline-admin-form" data-department-form>
+          <label>Department name<input name="name" required maxlength="100" placeholder="e.g. Cardiology"></label>
+          <label>Description<input name="description" maxlength="500" placeholder="Optional description"></label>
+          <button class="button button-primary" type="submit">Add department</button>
+          <p class="form-feedback" data-department-feedback aria-live="polite"></p>
+        </form>
+      </section>
+      <section id="accounts" class="dashboard-panel">
+        <div class="panel-heading"><div><span class="section-kicker">ACCESS</span><h2>Manage doctors and patients</h2><p>Enable or disable accounts, assign doctors to departments, and manage availability.</p></div></div>
+        <form class="inline-admin-form staff-create-form" data-doctor-form>
+          <label>Doctor name<input name="fullName" required maxlength="120"></label>
+          <label>Email address<input name="email" type="email" required maxlength="254"></label>
+          <label>Mobile number<input name="mobileNumber" type="tel" required maxlength="25"></label>
+          <label>Temporary password<input name="password" type="password" required minlength="8" maxlength="72"></label>
+          <button class="button button-primary" type="submit">Create doctor account</button>
+          <p class="form-feedback" data-doctor-feedback aria-live="polite"></p>
+        </form>
+        <div class="table-wrap"><table class="data-table"><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Department</th><th>Availability</th><th>Status</th><th>Action</th></tr></thead><tbody data-admin-accounts><tr><td colspan="7">Loading accounts…</td></tr></tbody></table></div>
+        <p class="data-disclaimer">Set a strong temporary password and share it with the doctor through your approved secure process.</p>
+      </section>
+    </div>
+  </main>
+  <dialog class="dashboard-dialog" data-admin-reschedule-dialog>
+    <form data-admin-reschedule-form>
+      <h2>Reschedule appointment</h2>
+      <label>New date and time<input name="scheduledAt" type="datetime-local" required data-admin-reschedule-time></label>
+      <input type="hidden" name="appointmentId">
+      <div class="dialog-actions"><button class="button button-outline" type="button" data-admin-dialog-close>Keep current time</button><button class="button button-primary" type="submit">Save new time</button></div>
+      <p class="form-feedback" data-admin-reschedule-feedback aria-live="polite"></p>
+    </form>
+  </dialog>
+  <footer class="auth-footer"><span>© <span data-current-year>2026</span> Care360 AI</span><span>Less Waiting, Better Healthcare.</span></footer>
+</body>
+</html>

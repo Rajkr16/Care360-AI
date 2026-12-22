@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5fbfb">
+  <title>Doctor dashboard | Care360 AI</title>
+  <link rel="icon" type="image/svg+xml" href="images/care360-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body class="dashboard-page" data-dashboard="doctor">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Care360 AI home"><img src="images/care360-mark.svg" width="42" height="42" alt=""><span class="brand-copy"><strong>Care360 <span>AI</span></strong><small>SMARTER CARE, SIMPLER DAYS</small></span></a>
+      <div class="dashboard-nav"><span class="role-badge">DOCTOR</span><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Toggle color theme"><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path></svg></button><button class="button button-outline button-small" type="button" data-logout>Log out</button></div>
+    </div>
+  </header>
+  <main class="dashboard-layout" id="main-content">
+    <aside class="dashboard-sidebar" aria-label="Doctor navigation">
+      <div class="sidebar-profile"><span class="sidebar-avatar" data-avatar-initials>--</span><span><strong data-sidebar-name>Loading profile</strong><small>Doctor workspace</small></span></div>
+      <nav class="sidebar-links"><a href="#overview" class="is-active">Overview</a><a href="#queue">Patient queue</a><a href="#today">Today's appointments</a><a href="#availability">Availability</a></nav>
+      <div class="sidebar-note"><strong>Patient privacy</strong><span>Only patients assigned to your queue are shown here.</span></div>
+    </aside>
+    <div class="dashboard-content">
+      <section id="overview" class="dashboard-welcome">
+        <div><span class="section-kicker">DOCTOR WORKSPACE</span><h1>Welcome, <span data-user-name>there</span></h1><p class="dashboard-intro">Your schedule and patient queue for today.</p></div>
+        <button class="button button-primary" type="button" data-call-next>Call next patient</button>
+      </section>
+      <p class="dashboard-feedback" data-dashboard-feedback role="status" aria-live="polite"></p>
+      <section class="dashboard-metrics" aria-label="Today's statistics">
+        <article class="metric-card"><span>Today's appointments</span><strong data-today-total>—</strong><small>Scheduled for today</small></article>
+        <article class="metric-card"><span>Patients waiting</span><strong data-waiting-count>—</strong><small>Live booked queue</small></article>
+        <article class="metric-card"><span>Completed today</span><strong data-completed-count>—</strong><small>Consultations recorded</small></article>
+      </section>
+      <section id="queue" class="dashboard-panel">
+        <div class="panel-heading panel-heading-actions"><div><span class="section-kicker">LIVE QUEUE</span><h2>Patient queue</h2><p>Queue information comes from today's booked appointments.</p></div><div class="availability-control" id="availability"><span data-availability-label>Availability status</span><button class="button button-outline button-small" type="button" data-availability-toggle>Loading…</button></div></div>
+        <div class="appointment-list" data-doctor-queue><p class="empty-state">Loading today's patient queue…</p></div>
+      </section>
+      <section id="today" class="dashboard-panel">
+        <div class="panel-heading"><div><span class="section-kicker">SCHEDULE</span><h2>Today's appointments</h2></div></div>
+        <div class="table-wrap"><table class="data-table"><thead><tr><th>Time</th><th>Patient</th><th>Token</th><th>Status</th><th>Action</th></tr></thead><tbody data-doctor-appointments><tr><td colspan="5">Loading today's appointments…</td></tr></tbody></table></div>
+        <div class="analytics-note"><strong>Consultation analytics</strong><span data-doctor-average>Average duration will appear after consultations are recorded.</span></div>
+      </section>
+      <section id="history" class="dashboard-panel">
+        <div class="panel-heading"><div><span class="section-kicker">PAST CONSULTATIONS</span><h2>Appointment history</h2></div></div>
+        <div class="appointment-list" data-doctor-history><p class="empty-state">No completed consultations yet.</p></div>
+      </section>
+    </div>
+  </main>
+  <footer class="auth-footer"><span>© <span data-current-year>2026</span> Care360 AI</span><span>Less Waiting, Better Healthcare.</span></footer>
+</body>
+</html>

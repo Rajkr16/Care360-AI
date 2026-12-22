@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5fbfb">
+  <meta name="description" content="Sign in to your Care360 AI account.">
+  <title>Log in | Care360 AI</title>
+  <link rel="icon" type="image/svg+xml" href="images/care360-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="auth-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Care360 AI home"><img src="images/care360-mark.svg" width="42" height="42" alt=""><span class="brand-copy"><strong>Care360 <span>AI</span></strong><small>SMARTER CARE, SIMPLER DAYS</small></span></a>
+      <nav class="auth-header-nav" aria-label="Account navigation"><a href="index.html">Back to home</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Toggle color theme"><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path></svg></button></nav>
+    </div>
+  </header>
+  <main class="auth-main" id="main-content">
+    <div class="auth-card">
+      <a class="auth-back-link" href="index.html"><span aria-hidden="true">←</span> Back to Care360 AI</a>
+      <div class="auth-heading"><span class="auth-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-8 9a8 8 0 0 1 16 0"></path></svg></span><span class="section-kicker">WELCOME BACK</span><h1>Log in to Care360</h1><p>Pick up where your care journey left off.</p></div>
+      <div class="demo-notice"><span aria-hidden="true">ⓘ</span><span><strong>Secure sign-in</strong><br>Your account is protected with a server-side session.</span></div>
+      <form class="auth-form" data-auth-form="login" novalidate>
+        <label for="login-email">Email address</label>
+        <input id="login-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="login-password">Password</label>
+        <div class="password-field"><input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" minlength="8" required><button type="button" class="password-toggle" data-password-toggle="login-password" aria-label="Show password">Show</button></div>
+        <button class="button button-primary button-full button-large" type="submit">Log in <span aria-hidden="true">→</span></button>
+        <p class="form-feedback" data-form-feedback aria-live="polite"></p>
+      </form>
+      <p class="auth-switch">New to Care360 AI? <a href="register.html">Create an account</a></p>
+      <p class="privacy-note"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="8" width="12" height="9" rx="2"></rect><path d="M7 8V5a3 3 0 0 1 6 0v3"></path></svg> Your personal information stays private and secure.</p>
+    </div>
+  </main>
+  <footer class="auth-footer"><span>© <span data-current-year>2026</span> Care360 AI</span><a href="index.html">Less Waiting, Better Healthcare.</a></footer>
+</body>
+</html>
